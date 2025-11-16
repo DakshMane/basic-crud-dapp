@@ -1,0 +1,22 @@
+[toolchain]
+package_manager = "yarn"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+crudapp = "3KxffMoe4WyGKxvs2qcExbESyaBHweSV8EMiZ7xZa3p5"
+
+[programs.devnet]
+crudapp = "3KxffMoe4WyGKxvs2qcExbESyaBHweSV8EMiZ7xZa3p5"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "vitest"
